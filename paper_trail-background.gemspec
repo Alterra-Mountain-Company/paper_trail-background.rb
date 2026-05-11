@@ -9,12 +9,13 @@ Gem::Specification.new do |spec|
   spec.description = spec.summary
   spec.homepage = "https://github.com/krainboltgreene/paper_trail-background.rb"
   spec.license = "HL3"
-  spec.required_ruby_version = "~> 3.2"
+  spec.required_ruby_version = ">= 3.2", "< 5.0"
 
   spec.files = Dir[File.join("lib", "**", "*"), "LICENSE", "README.md", "Rakefile"]
   spec.require_paths = ["lib"]
 
   spec.add_dependency "ar_after_transaction", "~> 1.1.0"
+  spec.add_dependency "ostruct"
   spec.add_dependency "paper_trail", ">= 10"
   spec.metadata["rubygems_mfa_required"] = "true"
 end
